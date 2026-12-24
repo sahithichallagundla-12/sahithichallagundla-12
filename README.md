@@ -1,54 +1,54 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f766e,100:1e3a8a&height=120&text=Sahithi%20Challagundla&fontColor=ffffff&fontSize=36" width="100%" alt="Sahithi Challagundla"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7c3aed,100:ec4899&height=200&text=Sahithi&fontSize=70&fontColor=a855f7&animation=fadeIn" width="100%" alt="Sahithi"/>
 
-**Backend · Full-Stack · AI Integration**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Backend+Developer;Full-Stack+Builder;Exploring+AI+Integration;CSE+%40+SRM+University+AP" alt="Typing intro"/>
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sahithichallagundla/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sahithi_challagundla/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:csahithi1225@gmail.com)
 
 </div>
 
-### `GET /about`
+---
 
-```json
-{
-  "education": "B.Tech CSE, SRM University AP",
-  "focus": ["backend systems", "full-stack web", "AI integration"],
-  "currently": "Intern at CCC Digital Private Limited"
-}
-```
+## ✨ What I do
+I build web applications, mostly on the backend side, and like adding AI where it solves a real problem.
 
-### `GET /toolbox`
+## 🧰 My toolkit
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,python,ts,nodejs,express,fastapi,spring,react,postgres,mongodb,git&perline=6" alt="Java, Python, TypeScript, Node.js, Express, FastAPI, Spring, React, PostgreSQL, MongoDB, Git"/>
+</div>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+## 🚀 Things I've worked on
 
-### `GET /projects`
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>💬 Parent Communication Portal</h3>
+Connects schools and parents, with AI assistance.<br/><br/>
+<a href="https://github.com/sahithichallagundla-12/Parent-Communication-Portal"><b>View project →</b></a>
+</td>
+<td width="50%" valign="top">
+<h3>🛡️ WebShield</h3>
+Security testing for websites and APIs. Team project in Java.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚙️ Aegis</h3>
+Predicts machine failures and explains why.
+</td>
+<td width="50%" valign="top">
+<h3>📄 InsureLens AI</h3>
+Answers insurance policy questions with source clauses.
+</td>
+</tr>
+</table>
 
-<details open>
-<summary><b>Parent Communication Portal</b>: connecting schools and parents</summary>
-<br/>
-Role-based portals with an AI agent layer. Express, Prisma, PostgreSQL, React.<br/>
-<a href="https://github.com/sahithichallagundla-12/Parent-Communication-Portal">View code →</a>
-</details>
-
-<details>
-<summary><b>WebShield</b>: security testing for websites and APIs</summary>
-<br/>
-Team project. Java 21, JavaFX, Spring Boot, MySQL.<br/>
-<a href="REPO_LINK">View code →</a>
-</details>
-
-<details>
-<summary><b>Aegis</b>: predicting machine failures</summary>
-<br/>
-FastAPI, scikit-learn, SHAP, ChromaDB.<br/>
-<a href="REPO_LINK">View code →</a>
-</details>
-
-### `POST /connect`
-
-[LinkedIn](YOUR_LINKEDIN) · [LeetCode](YOUR_LEETCODE) · [Email](mailto:YOUR_EMAIL)
+## 📊 LeetCode
+<div align="center">
+<img src="https://leetcard.jacoblin.cool/sahithi_challagundla?theme=dark&font=Fira%20Code" alt="LeetCode stats"/>
+</div>
