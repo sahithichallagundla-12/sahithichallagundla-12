@@ -43,7 +43,7 @@ AI and ML developer, CSE student at SRM University AP and intern at CCC Digital 
 <details open>
 <summary><b>Platforms for people</b></summary>
 
-- **[Parent Communication Portal](https://github.com/sahithichallagundla-12/Parent-Communication-Portal)**: schools and parents in one place
+- **Parent Communication Portal**: schools and parents in one place
 - **ServiceSphere**: vendor contracts and SLA tracking
 - **PG Management System**: owners, tenants and service staff
 - **Wishlist Gifting**: shared wishlists without duplicate gifts
