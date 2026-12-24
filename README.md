@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" width="100%" alt="Sahithi Challagundla: AI and ML developer"/>
+<img src="./hero.svg" width="100%" alt="Sahithi Challagundla: AI and ML developer"/>
 
 <div align="center">
 
